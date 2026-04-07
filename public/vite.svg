@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--logos" width="31.88" height="32" preserveAspectRatio="xMidYMid meet" viewBox="0 0 256 257">
+  <defs>
+    <linearGradient id="IconifyId1813088fe1fbc57ed2" x1="-.828%" x2="57.636%" y1="7.652%" y2="78.411%">
+      <stop offset="0%" stop-color="#41D1FF"></stop>
+      <stop offset="100%" stop-color="#BD34FE"></stop>
+    </linearGradient>
+    <linearGradient id="IconifyId1813088fe1fbc57ed3" x1="43.376%" x2="50.316%" y1="2.242%" y2="89.03%">
+      <stop offset="0%" stop-color="#FFEA83"></stop>
+      <stop offset="8.333%" stop-color="#FFDD35"></stop>
+      <stop offset="100%" stop-color="#FFA800"></stop>
+    </linearGradient>
+  </defs>
+  <path fill="url(#IconifyId1813088fe1fbc57ed2)" d="M255.153 37.936L147.774 248.33c-2.492 4.868-9.444 4.883-11.95.027L25.897 37.936c-2.693-5.263 1.144-11.458 7.027-11.458h215.191c5.894 0 9.734 6.21 7.038 11.458Z"></path>
+  <path fill="url(#IconifyId1813088fe1fbc57ed3)" d="M141.04 15.54L93.743 93.633a2.001 2.001 0 0 0 .19 2.213L159.2 165.7a2 2 0 0 1-1.488 3.3H102.5a2 2 0 0 0-1.638.85L22.457 251.15c-1.31 1.77 1.01 3.93 2.74 2.56l144.15-114.15a2 2 0 0 0 .14-2.82L106.6 77.01a2 2 0 0 1 1.54-3.3h57.3a2 2 0 0 0 1.88-1.31l20.44-59.58a2.003 2.003 0 0 0-3.08-2.25l-43.64 35z"></path>
+</svg>
